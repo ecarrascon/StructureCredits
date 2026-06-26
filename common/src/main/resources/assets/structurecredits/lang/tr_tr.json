@@ -5,7 +5,7 @@
   "text.structurecredits.message_no_creator": "§7Şuna hoş geldiniz: %1$s",
   "text.structurecredits.message_no_creator_dimensional_dungeon": "§7Şuna hoş geldiniz: %1$s",
 
-  "category.structurecredits.keys": "Structure Credits",
+  "key.category.structurecredits.keys": "Structure Credits",
   "key.structurecredits.deactivate_key": "Yapı Mesajını Devre Dışı Bırak",
   "text.structurecredits.deactivated": "§7Yapı mesajı devre dışı bırakıldı.",
   "text.structurecredits.activated": "§7Yapı mesajı etkinleştirildi.",

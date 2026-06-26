@@ -5,7 +5,7 @@
   "text.structurecredits.message_no_creator": "§7%1$s में आपका स्वागत है",
   "text.structurecredits.message_no_creator_dimensional_dungeon": "§7%1$s में आपका स्वागत है",
 
-  "category.structurecredits.keys": "Structure Credits",
+  "key.category.structurecredits.keys": "Structure Credits",
   "key.structurecredits.deactivate_key": "स्ट्रक्चर संदेश निष्क्रिय करें",
   "text.structurecredits.deactivated": "§7स्ट्रक्चर संदेश निष्क्रिय कर दिया गया है।",
   "text.structurecredits.activated": "§7स्ट्रक्चर संदेश सक्रिय कर दिया गया है।",

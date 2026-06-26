@@ -47,7 +47,7 @@ public class DisplayNameClient implements ClientTickEvent.Client {
 
                 if (!isPacket || (CONFIG_VALUES.getDontShowAll().stream().noneMatch(structureName::startsWith) && !CONFIG_VALUES.getDontShow().contains(structureName))) {
                     String messageKey = CONFIG_VALUES.isShowCreator() ? "text.structurecredits.message" : "text.structurecredits.message_no_creator";
-                    Minecraft.getInstance().player.displayClientMessage(
+                    showClientMessage(
                             Component.translatable(messageKey, structureNameFormatted, modName),
                             !CONFIG_VALUES.isChatMessage()
                     );
@@ -58,6 +58,18 @@ public class DisplayNameClient implements ClientTickEvent.Client {
                     }
                 }
             }
+        }
+    }
+
+    private static void showClientMessage(Component component, boolean actionBar) {
+        Minecraft instance = Minecraft.getInstance();
+        if (instance.player == null) {
+            return;
+        }
+        if (actionBar) {
+            instance.gui.setOverlayMessage(component, false);
+        } else {
+            instance.gui.getChat().addClientSystemMessage(component);
         }
     }
 
@@ -72,7 +84,7 @@ public class DisplayNameClient implements ClientTickEvent.Client {
         CONFIG_VALUES.setActive(isActive);
         CONFIG.save();
         String messageKey = isActive ? "text.structurecredits.activated" : "text.structurecredits.deactivated";
-        Minecraft.getInstance().player.displayClientMessage(Component.translatable(messageKey), true);
+        showClientMessage(Component.translatable(messageKey), true);
     }
 
     private void showLastStructureMessage() {
@@ -87,9 +99,9 @@ public class DisplayNameClient implements ClientTickEvent.Client {
             if (!CONFIG_VALUES.getDontShow().contains(lastStructure)) {
                 CONFIG_VALUES.getDontShow().add(lastStructure);
                 CONFIG.save();
-                Minecraft.getInstance().player.displayClientMessage(Component.translatable("text.structurecredits.dont_show"), true);
+                showClientMessage(Component.translatable("text.structurecredits.dont_show"), true);
             } else {
-                Minecraft.getInstance().player.displayClientMessage(Component.translatable("text.structurecredits.already_dont_show"), true);
+                showClientMessage(Component.translatable("text.structurecredits.already_dont_show"), true);
             }
         }
     }

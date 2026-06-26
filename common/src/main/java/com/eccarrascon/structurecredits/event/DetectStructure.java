@@ -6,11 +6,11 @@ import com.catastrophe573.dimdungeons.utils.DungeonUtils;
 import com.eccarrascon.structurecredits.StructureCredits;
 import com.eccarrascon.structurecredits.network.StructureCreditsNet;
 import dev.architectury.event.events.common.TickEvent;
-import net.minecraft.advancements.critereon.LocationPredicate;
+import net.minecraft.advancements.criterion.LocationPredicate;
 import net.minecraft.core.Holder;
+import net.minecraft.core.Registry;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.resources.ResourceKey;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
@@ -72,19 +72,16 @@ public class DetectStructure implements TickEvent.Player {
         List<StructureStart> structuresInChunk = level.structureManager()
                 .startsForStructure(playerChunkPos, predicate -> true);
 
-        for (StructureStart structure : structuresInChunk) {
-            ResourceLocation id = level.registryAccess()
-                    .registryOrThrow(Registries.STRUCTURE)
-                    .getKey(structure.getStructure());
-            ResourceKey<Structure> key = ResourceKey.create(Registries.STRUCTURE, id);
+        Registry<Structure> structureRegistry = level.registryAccess().lookupOrThrow(Registries.STRUCTURE);
 
-            Holder<Structure> holder = level.registryAccess()
-                    .registryOrThrow(Registries.STRUCTURE)
-                    .getHolderOrThrow(key);
+        for (StructureStart structure : structuresInChunk) {
+            Structure structureValue = structure.getStructure();
+            Holder<Structure> holder = structureRegistry.wrapAsHolder(structureValue);
 
             if (LocationPredicate.Builder.inStructure(holder).build().matches(level, x, y, z)) {
                 actualStructure = holder;
                 if (player instanceof ServerPlayer sp) {
+                    Identifier id = structureRegistry.getKey(structureValue);
                     StructureCreditsNet.sendStructureName(sp, id.toString());
                 }
                 break;

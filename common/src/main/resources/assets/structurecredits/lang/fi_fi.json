@@ -5,7 +5,7 @@
   "text.structurecredits.message_no_creator": "§7Tervetuloa kohteeseen: %1$s",
   "text.structurecredits.message_no_creator_dimensional_dungeon": "§7Tervetuloa kohteeseen: %1$s",
 
-  "category.structurecredits.keys": "Structure Credits",
+  "key.category.structurecredits.keys": "Structure Credits",
   "key.structurecredits.deactivate_key": "Deaktivoi Rakenteen Viesti",
   "text.structurecredits.deactivated": "§7Rakenteen viesti on deaktivoitu.",
   "text.structurecredits.activated": "§7Rakenteen viesti on aktivoitu.",

@@ -1,13 +1,11 @@
 package com.eccarrascon.structurecredits.registry;
 
 import com.mojang.blaze3d.platform.InputConstants;
-import net.fabricmc.api.EnvType;
-import net.fabricmc.api.Environment;
 import net.minecraft.client.KeyMapping;
+import net.minecraft.resources.Identifier;
 
 import java.util.Set;
 
-@Environment(EnvType.CLIENT)
 public class KeyMapRegistry {
     private static KeyMapRegistry instance;
 
@@ -15,28 +13,30 @@ public class KeyMapRegistry {
     private final KeyMapping showAgainMsgKeyMapping;
     private final KeyMapping dontShowMsgKeyMapping;
 
-    private static final String CATEGORY_KEY = "category.structurecredits.keys";
+    private static final KeyMapping.Category CATEGORY = KeyMapping.Category.register(
+            Identifier.fromNamespaceAndPath("structurecredits", "keys")
+    );
 
     private KeyMapRegistry() {
         deactivateMsgKeyMapping = new KeyMapping(
                 "key.structurecredits.deactivate_key",
                 InputConstants.Type.KEYSYM,
                 -1,
-                CATEGORY_KEY
+                CATEGORY
         );
 
         showAgainMsgKeyMapping = new KeyMapping(
                 "key.structurecredits.show_again_key",
                 InputConstants.Type.KEYSYM,
                 -1,
-                CATEGORY_KEY
+                CATEGORY
         );
 
         dontShowMsgKeyMapping = new KeyMapping(
                 "key.structurecredits.dont_show_key",
                 InputConstants.Type.KEYSYM,
                 -1,
-                CATEGORY_KEY
+                CATEGORY
         );
     }
 

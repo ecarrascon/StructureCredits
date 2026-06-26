@@ -16,28 +16,28 @@ logoFile = "icon.png"
 [[dependencies.structurecredits]]
 modId = "neoforge"
 type = "required"
-versionRange = "[21.1,)"
+versionRange = "[26.1.2,)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.structurecredits]]
 modId = "minecraft"
-mandatory = true
-versionRange = "[1.21.1,)"
+type = "required"
+versionRange = "[26.1.2,)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.structurecredits]]
 modId = "architectury"
 type = "required"
-versionRange = "[13.0.8,)"
+versionRange = "[20.0.7,)"
 ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies.structurecredits]]
 modId = "carrasconlib"
 type = "required"
-versionRange = "[1.21.1-0.1,)"
+versionRange = "[26.1.2-0.1,)"
 ordering = "AFTER"
 side = "BOTH"
 

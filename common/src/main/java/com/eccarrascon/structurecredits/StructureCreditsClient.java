@@ -7,13 +7,10 @@ import com.eccarrascon.structurecredits.registry.KeyMapRegistry;
 import dev.architectury.event.events.client.ClientTickEvent;
 import dev.architectury.networking.NetworkManager;
 import dev.architectury.registry.client.keymappings.KeyMappingRegistry;
-import net.fabricmc.api.EnvType;
-import net.fabricmc.api.Environment;
 
 import static com.eccarrascon.structurecredits.api.StructureCreditsAPI.flushPendingMappings;
 
 
-@Environment(EnvType.CLIENT)
 public class StructureCreditsClient {
 
     public static LibConfig<ConfigData> CONFIG;

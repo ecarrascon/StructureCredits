@@ -5,7 +5,7 @@
   "text.structurecredits.message_no_creator": "§7Bine ai venit la: %1$s",
   "text.structurecredits.message_no_creator_dimensional_dungeon": "§7Bine ai venit la: %1$s",
 
-  "category.structurecredits.keys": "Structure Credits",
+  "key.category.structurecredits.keys": "Structure Credits",
   "key.structurecredits.deactivate_key": "Dezactivează Mesajul Structurii",
   "text.structurecredits.deactivated": "§7Mesajul structurii a fost dezactivat.",
   "text.structurecredits.activated": "§7Mesajul structurii a fost activat.",

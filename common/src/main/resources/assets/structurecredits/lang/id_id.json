@@ -5,7 +5,7 @@
   "text.structurecredits.message_no_creator": "§7Selamat datang di: %1$s",
   "text.structurecredits.message_no_creator_dimensional_dungeon": "§7Selamat datang di: %1$s",
 
-  "category.structurecredits.keys": "Structure Credits",
+  "key.category.structurecredits.keys": "Structure Credits",
   "key.structurecredits.deactivate_key": "Nonaktifkan Pesan Struktur",
   "text.structurecredits.deactivated": "§7Pesan struktur telah dinonaktifkan.",
   "text.structurecredits.activated": "§7Pesan struktur telah diaktifkan.",

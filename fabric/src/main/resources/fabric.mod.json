@@ -27,11 +27,11 @@
     "structurecredits-common.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=0.16.9",
-    "minecraft": "~1.21.1",
-    "java": ">=21",
-    "architectury": ">=13.0.8",
-    "carrasconlib": ">=1.21.1-0.1",
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "architectury": ">=20.0.7",
+    "carrasconlib": ">=26.1.2-0.1",
     "fabric-api": "*"
   }
 }

@@ -5,7 +5,7 @@
   "text.structurecredits.message_no_creator": "§7Καλώς ήρθατε στο: %1$s",
   "text.structurecredits.message_no_creator_dimensional_dungeon": "§7Καλώς ήρθατε στο: %1$s",
 
-  "category.structurecredits.keys": "Credits Δομών",
+  "key.category.structurecredits.keys": "Credits Δομών",
   "key.structurecredits.deactivate_key": "Απενεργοποίηση Μηνύματος Δομής",
   "text.structurecredits.deactivated": "§7Το μήνυμα της δομής απενεργοποιήθηκε.",
   "text.structurecredits.activated": "§7Το μήνυμα της δομής ενεργοποιήθηκε.",

@@ -5,7 +5,7 @@
   "text.structurecredits.message_no_creator": "§7Benvenuto in: %1$s",
   "text.structurecredits.message_no_creator_dimensional_dungeon": "§7Benvenuto in: %1$s",
 
-  "category.structurecredits.keys": "Structure Credits",
+  "key.category.structurecredits.keys": "Structure Credits",
   "key.structurecredits.deactivate_key": "Disattiva Messaggio Struttura",
   "text.structurecredits.deactivated": "§7Il messaggio della struttura è stato disattivato.",
   "text.structurecredits.activated": "§7Il messaggio della struttura è stato attivato.",
